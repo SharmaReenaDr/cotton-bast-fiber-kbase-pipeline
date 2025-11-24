@@ -1,0 +1,26 @@
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rprofile
+renv/
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data & outputs
+data/*
+!data/.gitkeep
+results/
+*.html
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
